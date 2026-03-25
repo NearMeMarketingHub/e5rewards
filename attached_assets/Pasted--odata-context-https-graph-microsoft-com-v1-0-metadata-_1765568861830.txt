@@ -1,0 +1,61 @@
+{
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#servicePrincipals",
+    "@microsoft.graph.tips": "Use $select to choose only the properties your app needs, as this can lead to performance improvements. For example: GET servicePrincipals?$select=accountEnabled,addIns",
+    "value": [
+        {
+            "id": "95367360-3345-4dd4-aeb2-cbdff4f0e3bd",
+            "deletedDateTime": null,
+            "accountEnabled": true,
+            "alternativeNames": [],
+            "appDisplayName": "Replit",
+            "appDescription": null,
+            "appId": "0c40bdec-fc27-40e5-bb69-1b3425534e90",
+            "applicationTemplateId": null,
+            "appOwnerOrganizationId": "1231473b-4e69-45ad-91b0-a835938c842a",
+            "appRoleAssignmentRequired": false,
+            "createdDateTime": "2025-12-12T16:10:47Z",
+            "description": null,
+            "disabledByMicrosoftStatus": null,
+            "displayName": "Replit",
+            "homepage": "https://replit.com",
+            "loginUrl": null,
+            "logoutUrl": null,
+            "notes": null,
+            "notificationEmailAddresses": [],
+            "preferredSingleSignOnMode": null,
+            "preferredTokenSigningKeyThumbprint": null,
+            "replyUrls": [
+                "https://replit.com/connectors/oauth/callback"
+            ],
+            "servicePrincipalNames": [
+                "0c40bdec-fc27-40e5-bb69-1b3425534e90"
+            ],
+            "servicePrincipalType": "Application",
+            "signInAudience": "AzureADandPersonalMicrosoftAccount",
+            "tags": [
+                "WindowsAzureActiveDirectoryIntegratedApp"
+            ],
+            "tokenEncryptionKeyId": null,
+            "samlSingleSignOnSettings": null,
+            "addIns": [],
+            "appRoles": [],
+            "info": {
+                "logoUrl": "https://aadcdn.msftauthimages.net/dbd5a2dd-x0iwifgakbqug1zln1du84xzey-nje-xph40frhrgcc/appbranding/0hxnfokpnbtl-zuweu4zz-7bnn4qmkz9dwoigvexjl8/1033/bannerlogo?ts=638919567483585851%22,
+                "marketingUrl": null,
+                "privacyStatementUrl": "https://replit.com/privacy",
+                "supportUrl": null,
+                "termsOfServiceUrl": "https://replit.com/terms-of-service"
+            },
+            "keyCredentials": [],
+            "oauth2PermissionScopes": [],
+            "passwordCredentials": [],
+            "resourceSpecificApplicationPermissions": [],
+            "verifiedPublisher": {
+                "displayName": "Replit",
+                "verifiedPublisherId": "7018054",
+                "addedDateTime": "2025-09-01T22:01:58Z"
+            }
+        }
+    ]
+}
+ 

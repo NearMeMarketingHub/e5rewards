@@ -1,0 +1,65 @@
+`DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+(anonymous) @ @radix-ui_react-dialog.js?v=e2440260:327
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=e2440260:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=e2440260:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=e2440260:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=e2440260:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=e2440260:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=e2440260:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=e2440260:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=e2440260:19416
+commitRoot @ chunk-RPCDYKBN.js?v=e2440260:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=e2440260:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=e2440260:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=e2440260:18627Understand this error
+@radix-ui_react-dialog.js?v=e2440260:341 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ @radix-ui_react-dialog.js?v=e2440260:341
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=e2440260:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=e2440260:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=e2440260:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=e2440260:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=e2440260:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=e2440260:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=e2440260:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=e2440260:19416
+commitRoot @ chunk-RPCDYKBN.js?v=e2440260:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=e2440260:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=e2440260:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=e2440260:18627Understand this warning
+react-pdf.js?v=e2440260:41 Warning: UnknownErrorException: The API version "5.4.296" does not match the Worker version "4.4.168".
+printWarning2 @ react-pdf.js?v=e2440260:41
+warning9 @ react-pdf.js?v=e2440260:60
+onLoadError @ react-pdf.js?v=e2440260:27069
+(anonymous) @ react-pdf.js?v=e2440260:27107
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=e2440260:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=e2440260:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=e2440260:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=e2440260:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=e2440260:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=e2440260:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=e2440260:19447
+(anonymous) @ chunk-RPCDYKBN.js?v=e2440260:19328
+workLoop @ chunk-RPCDYKBN.js?v=e2440260:197
+flushWork @ chunk-RPCDYKBN.js?v=e2440260:176
+performWorkUntilDeadline @ chunk-RPCDYKBN.js?v=e2440260:384Understand this error
+DocumentViewer.tsx:51 [PDF Viewer] Failed to load as PDF: {url: '/objects/uploads/c66dd981-169a-4976-922d-8db5b28da890', error: 'The API version "5.4.296" does not match the Worker version "4.4.168".', errorDetails: UnknownErrorException, workerSrc: '/pdf.worker.min.mjs'}
+onDocumentLoadError @ DocumentViewer.tsx:51
+onLoadError @ react-pdf.js?v=e2440260:27071
+(anonymous) @ react-pdf.js?v=e2440260:27107
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=e2440260:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=e2440260:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=e2440260:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=e2440260:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=e2440260:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=e2440260:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=e2440260:19447
+(anonymous) @ chunk-RPCDYKBN.js?v=e2440260:19328
+workLoop @ chunk-RPCDYKBN.js?v=e2440260:197
+flushWork @ chunk-RPCDYKBN.js?v=e2440260:176
+performWorkUntilDeadline @ chunk-RPCDYKBN.js?v=e2440260:384Understand this error
+DocumentViewer.tsx:57 [PDF Viewer] Attempting to render as image instead...
+DocumentViewer.tsx:118 [Image Viewer] Failed to load as image after PDF failure: {url: '/objects/uploads/c66dd981-169a-4976-922d-8db5b28da890'}
